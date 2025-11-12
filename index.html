@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Wedub.Tv</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Wedub.Tv</h1>
+    <p>Animelar, Dramalar va Kinolar bir joyda</p>
+  </header>
+
+  <nav id="buttons">
+    <button onclick="showCategory('anime')">Animelar</button>
+    <button onclick="showCategory('drama')">Dramalar</button>
+    <button onclick="showCategory('kino')">Kinolar</button>
+  </nav>
+
+  <main id="videos">
+    <!-- Animelar -->
+    <div class="category" id="anime">
+      <h2>Animelar</h2>
+      <div class="film">
+        <video controls>
+          <source src="videos/anime1.mp4" type="video/mp4">
+        </video>
+        <h3>Anime 1</h3>
+      </div>
+      <div class="film">
+        <video controls>
+          <source src="videos/anime2.mp4" type="video/mp4">
+        </video>
+        <h3>Anime 2</h3>
+      </div>
+    </div>
+
+    <!-- Dramalar -->
+    <div class="category" id="drama">
+      <h2>Dramalar</h2>
+      <div class="film">
+        <video controls>
+          <source src="videos/drama1.mp4" type="video/mp4">
+        </video>
+        <h3>Drama 1</h3>
+      </div>
+    </div>
+
+    <!-- Kinolar -->
+    <div class="category" id="kino">
+      <h2>Kinolar</h2>
+      <div class="film">
+        <video controls>
+          <source src="videos/film1.mp4" type="video/mp4">
+        </video>
+        <h3>Film 1</h3>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 KinoWorld. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

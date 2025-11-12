@@ -1,0 +1,102 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+
+  color: white;
+  text-align: center;
+}
+
+
+
+
+/* Umumiy */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  text-align: center;
+}
+
+/* Header */
+header {
+  padding: 30px 10px;
+  background: rgba(0,0,0,0.6);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+header h1 {
+  font-size: 3em;
+  margin-bottom: 5px;
+}
+header p {
+  font-size: 1.2em;
+  color: #ffcc00;
+}
+
+/* Tugmalar */
+nav {
+  margin: 20px 0;
+}
+button {
+  margin: 0 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+button:hover {
+  background: #ffcc00;
+  color: black;
+  transform: scale(1.1);
+}
+button:nth-child(1) { background: #ff6f61; }
+button:nth-child(2) { background: #6b5b95; }
+button:nth-child(3) { background: #88b04b; }
+
+/* Videolar galereya */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+.category {
+  display: none;
+}
+.film {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 10px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.film:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+.film video {
+  width: 100%;
+  border-radius: 10px;
+}
+.film h3 {
+  margin-top: 10px;
+  color: #ffcc00;
+}
+
+/* Footer */
+footer {
+  padding: 15px;
+  background: rgba(0,0,0,0.7);
+  margin-top: 20px;
+}
+
+
